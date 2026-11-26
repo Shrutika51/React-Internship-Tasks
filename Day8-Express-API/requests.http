@@ -1,0 +1,9 @@
+
+POST http://localhost:5000/api/students
+Content-Type: application/json
+
+{
+  "name": "Neha Kulkarni",
+  "email": "neha@gmail.com",
+  "course": "Full Stack Development"
+}
