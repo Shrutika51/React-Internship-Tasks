@@ -1,0 +1,50 @@
+<div class="form-container">
+  <h1>Student Registration</h1>
+  <p class="subtitle">Enter your details to register</p>
+
+  <form [formGroup]="studentForm" (ngSubmit)="onSubmit()">
+
+    <label>Student Name</label>
+    <input type="text" formControlName="name" placeholder="Enter your name">
+
+    @if (studentForm.controls.name.touched && studentForm.controls.name.invalid) {
+      <small class="error">Name is required and must have at least 3 characters.</small>
+    }
+
+    <label>Email Address</label>
+    <input type="email" formControlName="email" placeholder="Enter your email">
+
+    @if (studentForm.controls.email.touched && studentForm.controls.email.invalid) {
+      <small class="error">Please enter a valid email address.</small>
+    }
+
+    <label>Select Course</label>
+    <select formControlName="course">
+      <option value="">Select a course</option>
+      <option value="Computer Science">Computer Science</option>
+      <option value="Information Technology">Information Technology</option>
+      <option value="Data Science">Data Science</option>
+      <option value="Computer Engineering">Computer Engineering</option>
+    </select>
+
+    @if (studentForm.controls.course.touched && studentForm.controls.course.invalid) {
+      <small class="error">Please select a course.</small>
+    }
+
+    <button type="submit" [disabled]="loading">
+      {{ loading ? 'Submitting...' : 'Register Student' }}
+    </button>
+  </form>
+
+  @if (loading) {
+    <p class="loading">Submitting student details...</p>
+  }
+
+  @if (successMessage) {
+    <p class="success">{{ successMessage }}</p>
+  }
+
+  @if (errorMessage) {
+    <p class="error">{{ errorMessage }}</p>
+  }
+</div>

@@ -1,0 +1,20 @@
+
+<div class="student-card">
+
+  <div class="student-avatar">
+    {{ student.name.charAt(0) }}
+  </div>
+
+  <h3>{{ student.name }}</h3>
+
+  <p class="email">{{ student.email }}</p>
+
+  <p><strong>Course:</strong> {{ student.course }}</p>
+
+  <span
+    class="status"
+    [class.inactive]="student.status === 'Inactive'">
+    {{ student.status }}
+  </span>
+
+</div>

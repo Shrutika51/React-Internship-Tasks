@@ -1,0 +1,20 @@
+<div class="details-container">
+
+  @if (student) {
+    <h1>Student Details</h1>
+
+    <div class="details-card">
+      <h2>{{ student.name }}</h2>
+
+      <p><strong>Student ID:</strong> {{ student.id }}</p>
+      <p><strong>Email:</strong> {{ student.email }}</p>
+      <p><strong>Course:</strong> {{ student.course }}</p>
+    </div>
+  } @else {
+    <h1>Student Not Found</h1>
+    <p>The requested student does not exist.</p>
+  }
+
+  <a routerLink="/students">Back to Student List</a>
+
+</div>

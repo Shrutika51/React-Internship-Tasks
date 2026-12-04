@@ -1,0 +1,22 @@
+
+<div class="dashboard">
+
+  <header class="header">
+    <h1>Student Management System</h1>
+    <p>Manage and view all student information</p>
+  </header>
+
+  <section class="summary">
+    <h2>Student Dashboard</h2>
+    <p>Total Students: {{ students.length }}</p>
+  </section>
+
+  <section class="student-container">
+
+    @for (student of students; track student.id) {
+      <app-student-card [student]="student"></app-student-card>
+    }
+
+  </section>
+
+</div>

@@ -1,0 +1,47 @@
+
+.student-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e7eb;
+}
+
+.student-avatar {
+  width: 60px;
+  height: 60px;
+  background: #dbeafe;
+  color: #2563eb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.student-card h3 {
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.email {
+  color: #64748b;
+}
+
+.status {
+  display: inline-block;
+  background: #dcfce7;
+  color: #15803d;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.status.inactive {
+  background: #fee2e2;
+  color: #dc2626;
+}
